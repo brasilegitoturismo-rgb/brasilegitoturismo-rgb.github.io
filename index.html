@@ -9,6 +9,8 @@
   <meta name="theme-color" content="#11100E">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://brasilegitoturismo.com/">
+  <link rel="icon" href="/favicon.ico?v=2" type="image/x-icon" sizes="any">
+  <link rel="apple-touch-icon" href="/brasil-egito-logo-premium.png">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Brasil Egito Turismo">
@@ -126,10 +128,12 @@
     .nav-wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
     .brand { display: flex; align-items: center; gap: .9rem; }
     .brand-mark {
-      width: 42px; aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--gold);
-      color: var(--gold-light); font-family: 'Cinzel', serif; font-size: .8rem; letter-spacing: .08em; transform: rotate(45deg);
+      width: 56px; height: 56px; flex: 0 0 56px; display: block;
+      object-fit: contain; border-radius: 12px;
     }
-    .brand-mark span { transform: rotate(-45deg); }
+    @media (max-width: 720px) {
+      .brand-mark { width: 48px; height: 48px; flex-basis: 48px; border-radius: 10px; }
+    }
     .brand-name { display: grid; line-height: 1.1; }
     .brand-name strong { color: #fff; font-family: 'Cinzel', serif; font-size: .96rem; letter-spacing: .08em; }
     .brand-name small { color: var(--gold-light); font-size: .61rem; letter-spacing: .19em; text-transform: uppercase; }
@@ -588,7 +592,7 @@
   <header id="header">
     <div class="container nav-wrap">
       <a class="brand" href="#inicio" aria-label="Brasil Egito Turismo — início">
-        <span class="brand-mark" aria-hidden="true"><span>BE</span></span>
+        <img class="brand-mark" src="/brasil-egito-logo-premium.png" width="56" height="56" alt="" aria-hidden="true">
         <span class="brand-name"><strong>Brasil Egito</strong><small>Turismo</small></span>
       </a>
       <nav id="nav" aria-label="Navegação principal">
@@ -968,7 +972,7 @@
       <div class="footer-grid">
         <div class="footer-about">
           <a class="brand" href="#inicio">
-            <span class="brand-mark" aria-hidden="true"><span>BE</span></span>
+            <img class="brand-mark" src="/brasil-egito-logo-premium.png" width="56" height="56" alt="" aria-hidden="true">
             <span class="brand-name"><strong>Brasil Egito</strong><small>Turismo</small></span>
           </a>
           <p>Grupos cuidadosamente planejados, conforto e acompanhamento pessoal. João e Vera no Egito com vocês.</p>
